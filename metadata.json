@@ -1,0 +1,5 @@
+{
+  "name": "AI for Health",
+  "description": "A prototype for an AI-Enabled tool that simplifies diagnostics based on symptoms, detects malnutrition using computer vision, and provides real-time outbreak alerts to district officials.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"]
+}
